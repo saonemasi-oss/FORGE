@@ -123,7 +123,7 @@ cd backend && gcloud run deploy forge-backend --source . --region europe-west2 \
 # frontend (inject backend URL)
 cd frontend && gcloud run deploy forge-frontend --source . --region europe-west2 \
   --allow-unauthenticated --memory 512Mi --port 8080 \
-  --set-env-vars "FORGE_API_URL=<(https://forge-backend-150551383910.europe-west2.run.app/docs)>"
+  --set-env-vars "FORGE_API_URL=<https://forge-backend-150551383910.europe-west2.run.app/docs>"
 ```
 
 ---
