@@ -1,0 +1,43 @@
+exercise,muscle_group,movement_type,equipment
+Back Squat,quads,compound,barbell
+Front Squat,quads,compound,barbell
+Hack Squat,quads,compound,machine
+Sissy Squat,quads,isolation,bodyweight
+Leg Press,quads,compound,machine
+Leg Extension,quads,isolation,machine
+Leg Curl,hamstrings,isolation,machine
+Romanian Deadlift,hamstrings,compound,barbell
+Deadlift,back,compound,barbell
+Power Clean,back,compound,barbell
+Calf Raise,calves,isolation,machine
+Bench Press,chest,compound,barbell
+Incline Bench Press,chest,compound,barbell
+Dumbbell Fly,chest,isolation,dumbbell
+Pec Deck,chest,isolation,machine
+Cable Crossover,chest,isolation,cable
+Dip,chest,compound,bodyweight
+Pullover,back,isolation,dumbbell
+Chin-Up,back,compound,bodyweight
+Pull-Up,back,compound,bodyweight
+Lat Pulldown,back,compound,cable
+Barbell Row,back,compound,barbell
+T-Bar Row,back,compound,barbell
+Seated Cable Row,back,compound,cable
+One-Arm Row,back,compound,dumbbell
+Shrug,traps,isolation,barbell
+Upright Row,shoulders,compound,barbell
+Overhead Press,shoulders,compound,barbell
+Behind-Neck Press,shoulders,compound,barbell
+Clean and Press,shoulders,compound,barbell
+Lateral Raise,shoulders,isolation,dumbbell
+Rear Delt Fly,shoulders,isolation,dumbbell
+Face Pull,shoulders,isolation,cable
+Barbell Curl,biceps,isolation,barbell
+Dumbbell Curl,biceps,isolation,dumbbell
+Preacher Curl,biceps,isolation,barbell
+Concentration Curl,biceps,isolation,dumbbell
+Skull Crusher,triceps,isolation,barbell
+Tricep Pushdown,triceps,isolation,cable
+Close-Grip Bench Press,triceps,compound,barbell
+Wrist Curl,forearms,isolation,barbell
+Sit-Up,abs,isolation,bodyweight

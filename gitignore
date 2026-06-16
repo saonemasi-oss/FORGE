@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data — large/regenerable artifacts (keep the small raw CSVs, ignore generated logs)
+data/processed/synthetic_logs.csv
+data/processed/*.png
+
+# Models are committed (they're tiny and the API needs them), but ignore stray exports
+models/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cloud / secrets — NEVER commit credentials
+*.json.key
+service-account*.json
+.env
+gcloud-key.json
