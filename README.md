@@ -8,6 +8,8 @@
 
 MSc Data Science project · models trained on 30 historical programs spanning 1946–2022.
 
+*by Sawan Masi · QMUL MSc Data Science*
+
 ---
 
 ## The idea
@@ -141,4 +143,4 @@ Program parameters are factual training prescriptions documented in publicly ava
 
 ## Key techniques
 
-PySpark-style data mining · K-Means / DBSCAN · agglomerative clustering (Ward) · Apriori association rules · LOOCV & repeated stratified CV · logistic regression, random forest, XGBoost-style ensembling · PyTorch LSTM & Transformer encoders · split-by-group evaluation · FastAPI · Streamlit · Google Cloud Run · Cloud Native Buildpacks.
+K-Means clustering · agglomerative clustering (Ward) · Apriori association rules · LOOCV & repeated stratified cross-validation · logistic regression · random forest · ridge regression · PyTorch LSTM & Transformer encoders · split-by-group evaluation · FastAPI · Streamlit · Google Cloud Run · Cloud Native Buildpacks.
